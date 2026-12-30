@@ -30,3 +30,6 @@ The pages that play them live in [bdgroves.github.io](https://github.com/bdgrove
 | `yosemite-diorama.mp4` | `blog/img/yosemite-diorama/yosemite-diorama.mp4` |
 | `yosemite-flyover-1080.mp4` | `blog/img/yosemite-flyover/yosemite-flyover-1080.mp4` |
 | `yosemite-flyover.mp4` | `blog/img/yosemite-flyover/yosemite-flyover.mp4` |
+| `dakar/`, 16 short films, one per day of the 2027 Dakar | `dakar/film/` |
+| `giro/`, one short film per stage of the 2027 Giro | `giro/clips/` |
+| `tdf/`, one short film per stage of the 2027 Tour | `tdf/clips/` |
