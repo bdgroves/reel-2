@@ -10,6 +10,8 @@ The pages that play them live in [bdgroves.github.io](https://github.com/bdgrove
 | `Giro-2027-Stage-16.mp4` | `giro/Giro-2027-Stage-16.mp4` |
 | `Little-Reno.mp4` | `little-reno/Little-Reno.mp4` |
 | `Tour-2027-Stage-18.mp4` | `tdf/Tour-2027-Stage-18.mp4` |
+| `hetch-hetchy-film-1080.mp4` | new here, for `/tuolumne/hetch-hetchy/` |
+| `hetch-hetchy-film.mp4` | new here, the smaller copy for phones |
 | `mono-flyover-1080.mp4` | `blog/img/mono-flyover/mono-flyover-1080.mp4` |
 | `mono-flyover.mp4` | `blog/img/mono-flyover/mono-flyover.mp4` |
 | `mustique-flight.mp4` | `blog/img/grenadines/mustique-flight.mp4` |
